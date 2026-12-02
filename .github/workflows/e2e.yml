@@ -23,7 +23,7 @@ jobs:
 
     - name: Capture Screenshot
       id: screenshot
-      uses: swinton/screenshot-website@v1.x
+      uses: ./
       with:
         source: https://github.com/swinton/screenshot-website
         destination: github-com-swinton-screenshot-website-${{ matrix.os }}-${{ matrix.width }}.png
@@ -42,7 +42,7 @@ jobs:
 
     - name: Capture Screenshot
       id: screenshot
-      uses: swinton/screenshot-website@v1.x
+      uses: ./
       with:
         source: https://github.com/swinton/screenshot-website
         destination: github-com-swinton-screenshot-website-${{ matrix.os }}-${{ matrix.width }}.png
@@ -61,7 +61,7 @@ jobs:
 
     - name: Capture Screenshot
       id: screenshot
-      uses: swinton/screenshot-website@v1.x
+      uses: ./
       with:
         source: https://github.com/swinton/screenshot-website
         destination: github-com-swinton-screenshot-website-${{ matrix.os }}-${{ matrix.width }}.png
